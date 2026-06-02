@@ -8,5 +8,5 @@ if __name__ == "__main__":
 
     result = remove_duplicates_and_sort(numbers)
     print("Original list: ", numbers)
-    print("Sorted list without duplicates: ", result)
+    print("Sorted without duplicates: ", result)
     
