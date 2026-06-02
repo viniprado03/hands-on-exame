@@ -1,0 +1,25 @@
+1 consultants = [
+2 { name: 'Peyton Turner', company: 'Walker Inc' },
+3 { name: 'Isaias Fritsch', company: 'Walker Inc' },
+4 { name: 'Susana Wilderman', company: 'Nolan Inc' }
+5 ]
+6
+7 # Output should be:
+8 # {
+9 # Walker Inc: [
+10 # {
+11 # name:"Peyton Turner",
+12 # company:"Walker Inc"
+13 # },
+14 # {
+15 # name:"Isaias Fritsch",
+16 # company:"Walker Inc"
+17 # }
+18 # ],
+19 # Nolan Inc: [
+20 # {
+21 # name:"Susana Wilderman",
+22 # company:"Nolan Inc"
+23 # }
+24 # ]
+25 # }
